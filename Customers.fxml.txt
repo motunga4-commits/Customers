@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<GridPane alignment="CENTER" hgap="15.0" vgap="12.0" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="application.CustomerController">
+    <columnConstraints>
+        <ColumnConstraints halignment="RIGHT" />
+        <ColumnConstraints />
+    </columnConstraints>
+    <children>
+        <Label text="Name:" />
+        <TextField fx:id="custName" prefWidth="200.0" GridPane.columnIndex="1" />
+
+        <Label text="Phone:" GridPane.rowIndex="1" />
+        <TextField fx:id="custPhone" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+
+        <Label text="Email:" GridPane.rowIndex="2" />
+        <TextField fx:id="custEmail" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+
+        <Button maxWidth="Infinity" onAction="#handleSaveCustomer" style="-fx-background-color: #337ab7; -fx-text-fill: white;" text="Save Customer" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+
+        <Label text="Registered:" GridPane.rowIndex="4" />
+        <ComboBox fx:id="registeredCustCombo" prefWidth="200.0" GridPane.columnIndex="1" GridPane.rowIndex="4" />
+
+        <Button maxWidth="Infinity" onAction="#handleRemoveCustomer" style="-fx-background-color: #337ab7; -fx-text-fill: white;" text="Remove Customer" GridPane.columnIndex="1" GridPane.rowIndex="5" />
+    </children>
+    <padding><Insets bottom="30.0" left="30.0" right="30.0" top="30.0" /></padding>
+</GridPane>

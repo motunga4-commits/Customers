@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<GridPane alignment="CENTER" hgap="15.0" vgap="15.0" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="application.MovieController">
+    <columnConstraints>
+        <ColumnConstraints halignment="RIGHT" hgrow="SOMETIMES" />
+        <ColumnConstraints hgrow="SOMETIMES" />
+    </columnConstraints>
+    <children>
+        <Label text="Genres:" GridPane.rowIndex="0" />
+        <ComboBox fx:id="genreCombo" prefWidth="200.0" onAction="#handleGenreSelection" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+
+        <Label text="Name:" GridPane.rowIndex="1" />
+        <TextField fx:id="movieNameField" prefWidth="200.0" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+
+        <Button fx:id="saveBtn" maxWidth="Infinity" onAction="#handleSaveMovie" style="-fx-background-color: #337ab7; -fx-text-fill: white;" text="Save Movie" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+
+        <Label text="Registered:" GridPane.rowIndex="3" />
+        <ComboBox fx:id="registeredMovieCombo" prefWidth="200.0" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+
+        <Button fx:id="removeBtn" maxWidth="Infinity" onAction="#handleRemoveMovie" style="-fx-background-color: #337ab7; -fx-text-fill: white;" text="Remove Movie" GridPane.columnIndex="1" GridPane.rowIndex="4" />
+    </children>
+    <padding><Insets bottom="25.0" left="25.0" right="25.0" top="25.0" /></padding>
+</GridPane>
